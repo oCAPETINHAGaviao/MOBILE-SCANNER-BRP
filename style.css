@@ -1,0 +1,261 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080808;
+    color: #eeeeee;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 1px solid #252525;
+}
+
+.brp-logo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header h1 span {
+    color: #39d66b;
+}
+
+header p {
+    color: #999;
+    font-size: 11px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+header small {
+    display: block;
+    color: #39d66b;
+    font-size: 10px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+main {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.scanner {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.scanner h2 {
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.scanner > p {
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.compare-section {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 9px;
+    padding: 17px;
+    margin-bottom: 17px;
+}
+
+.compare-section h3 {
+    color: #39d66b;
+    font-size: 15px;
+}
+
+.compare-section p {
+    color: #aaa;
+    font-size: 12px;
+    margin: 9px 0 15px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.select-btn {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.reference-btn {
+    background: #168b3d;
+    border: 1px solid #27d65c;
+    color: white;
+}
+
+.reference-btn:hover {
+    background: #20b94f;
+}
+
+.player-btn {
+    background: #b82020;
+    border: 1px solid #ed3939;
+    color: white;
+}
+
+.player-btn:hover {
+    background: #e52b2b;
+}
+
+#referenceName,
+#playerName {
+    color: #aaa;
+    font-size: 11px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+.compare-btn {
+    width: 100%;
+    padding: 18px;
+    background: #c82020;
+    border: 1px solid #ed3939;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px 0 20px;
+}
+
+.compare-btn:hover:not(:disabled) {
+    background: #ed2929;
+}
+
+.compare-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#progressArea {
+    height: 9px;
+    background: #292929;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: #39d66b;
+    transition: width 0.2s;
+}
+
+#status {
+    color: #39d66b;
+    font-size: 12px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    margin: 20px 0;
+}
+
+.result {
+    background: #1c1c1c;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    padding: 13px 5px;
+    text-align: center;
+}
+
+.result span {
+    display: block;
+    font-size: 9px;
+    color: #aaa;
+}
+
+.result strong {
+    display: block;
+    font-size: 23px;
+    color: #39d66b;
+    margin-top: 8px;
+}
+
+#report {
+    background: #090909;
+    border: 1px solid #292929;
+    border-radius: 7px;
+    padding: 15px;
+    min-height: 100px;
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+    font-size: 12px;
+}
+
+footer small {
+    display: block;
+    color: #39d66b;
+    margin-top: 7px;
+}
+
+@media (max-width: 450px) {
+    .brp-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    .scanner {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    #results {
+        grid-template-columns: 1fr;
+    }
+}

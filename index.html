@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>MOBILE SCANNER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="brp-logo.jpeg" alt="Brasil Roleplay" class="brp-logo">
+
+    <h1>MOBILE <span>SCANNER</span></h1>
+    <p>ANTI-CHEAT DETECTION SYSTEM</p>
+    <small>POWERED BY GAVIAO</small>
+</header>
+
+<main>
+    <section class="scanner">
+
+        <h2>SISTEMA DE COMPARAÇÃO</h2>
+        <p>Compare a instalação original com os arquivos do jogador.</p>
+
+        <div class="compare-section">
+            <h3>01 - PASTA ORIGINAL</h3>
+            <p>Selecione a instalação limpa do Brasil Roleplay.</p>
+
+            <label for="referenceInput" class="select-btn reference-btn">
+                SELECIONAR PASTA LIMPA
+            </label>
+
+            <input type="file" id="referenceInput"
+                   webkitdirectory directory multiple>
+
+            <div id="referenceName">Nenhuma pasta original selecionada</div>
+        </div>
+
+        <div class="compare-section">
+            <h3>02 - PASTA DO JOGADOR</h3>
+            <p>Selecione a pasta que será investigada.</p>
+
+            <label for="playerInput" class="select-btn player-btn">
+                SELECIONAR PASTA DO JOGADOR
+            </label>
+
+            <input type="file" id="playerInput"
+                   webkitdirectory directory multiple>
+
+            <div id="playerName">Nenhuma pasta do jogador selecionada</div>
+        </div>
+
+        <button id="compareButton" class="compare-btn" disabled>
+            COMPARAR
+        </button>
+
+        <div id="progressArea">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="status">AGUARDANDO SELEÇÃO DAS PASTAS</p>
+
+        <div id="results">
+            <div class="result">
+                <span>ARQUIVOS ANALISADOS</span>
+                <strong id="totalFiles">0</strong>
+            </div>
+
+            <div class="result">
+                <span>ARQUIVOS SUSPEITOS</span>
+                <strong id="suspiciousFiles">0</strong>
+            </div>
+
+            <div class="result">
+                <span>ARQUIVOS MODIFICADOS</span>
+                <strong id="modifiedFiles">0</strong>
+            </div>
+        </div>
+
+        <h3>RELATÓRIO DA COMPARAÇÃO</h3>
+
+        <div id="report">
+            Aguardando seleção das pastas...
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    MOBILE SCANNER
+    <small>CRIADO POR GAVIAO</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
